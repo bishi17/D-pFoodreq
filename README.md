@@ -1,2 +1,2 @@
 # D-pFoodreq
-The code and sources about D-pFoodreq.Please contact us via zhifangliu190@gmail.com to obtain the D-pFoodreq code and related resources.
+The D-pFoodreq folder contains the code resources for the D-pFoodreq paper. If you need assistance in reproducing the code, please contact us at zhifangliu190@gmail.com.
